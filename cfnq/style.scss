@@ -1,0 +1,135 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+    background-color: #262626;
+
+    list-style: none;
+    text-decoration: none;
+
+    color: inherit;
+}
+
+@font-face {
+    font-family: "barlow-r";
+    src: url(Barlow-Regular.ttf);
+}
+
+@font-face {
+    font-family: "barlow-m";
+    src: url(Barlow-Medium.ttf);
+}
+
+@font-face {
+    font-family: "barlow-sb";
+    src: url(Barlow-SemiBold.ttf);
+}
+
+.russian{
+    width: 100%;
+    height: 100px;
+
+    .dnepr{
+        width: 100%;
+        height: 100%;
+
+        justify-content: center;
+        align-items: center;
+    }
+
+    .dnepr_p{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .vibor{
+        width: 60%;
+
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .vibor_2{
+        width: 90%;
+
+        display: flex;
+        justify-content: space-around;
+
+
+        a{
+            width: 50%;
+            height: 100%;
+
+            border-radius: 5px;
+            background-color: #262626;
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-family: "barlow-r";
+            font-size: 18px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            transition: 0.5s all ease;
+        }
+
+        a:hover{
+            background-color:#1A1A1A;
+        }
+    }
+
+
+
+    .knop{
+        width: 135px;
+        height: 50px;
+
+        border: none;
+        border-radius: 8px;
+
+        color: black;
+        background-color: #9EFF00;
+
+        font-family: "barlow-m";
+        font-size: 18px;
+    }
+}
+
+.GANDONI{
+    width: 100%;
+    height: 796px;
+
+    .gandoni_p{
+        display: flex;
+        flex-direction: row;
+    }
+
+    .popa{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        background-image: url(Abstract\ Design.png);
+    }
+    .zag{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        h1{
+            color: white;
+
+            font-family: "barlow-sb";
+            font-size: 68px;
+        }
+    
+    }
+
+
+}
