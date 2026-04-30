@@ -76,6 +76,10 @@
 .GANDONI {
   width: 100%;
   height: 796px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 .GANDONI .gandoni_p {
   display: flex;
@@ -84,7 +88,7 @@
 .GANDONI .popa {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
   background-image: url(Abstract\ Design.png);
 }
@@ -97,4 +101,14 @@
   color: white;
   font-family: "barlow-sb";
   font-size: 68px;
+}
+.GANDONI .chtoto {
+  width: 80%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  font-family: "barlow-r";
+  font-size: 22px;
+  color: #ffffff;
 }/*# sourceMappingURL=style.css.map */
